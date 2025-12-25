@@ -1,0 +1,6 @@
+{
+  "/concierge/page": "app/concierge/page.js",
+  "/experiences/page": "app/experiences/page.js",
+  "/page": "app/page.js",
+  "/rooms/page": "app/rooms/page.js"
+}

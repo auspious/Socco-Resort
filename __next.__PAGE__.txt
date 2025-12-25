@@ -1,0 +1,10 @@
+1:"$Sreact.fragment"
+2:I[17989,["/Socco/_next/static/chunks/22501394fc3e6a8e.js","/Socco/_next/static/chunks/cb0245c14493f0df.js","/Socco/_next/static/chunks/943258493f25a0da.js","/Socco/_next/static/chunks/cd0330316fed69ec.js","/Socco/_next/static/chunks/f4e7d0d2395103d7.js"],"HeroSection"]
+3:I[75537,["/Socco/_next/static/chunks/22501394fc3e6a8e.js","/Socco/_next/static/chunks/cb0245c14493f0df.js","/Socco/_next/static/chunks/943258493f25a0da.js","/Socco/_next/static/chunks/cd0330316fed69ec.js","/Socco/_next/static/chunks/f4e7d0d2395103d7.js"],"EstateGallery"]
+4:I[3199,["/Socco/_next/static/chunks/22501394fc3e6a8e.js","/Socco/_next/static/chunks/cb0245c14493f0df.js","/Socco/_next/static/chunks/943258493f25a0da.js","/Socco/_next/static/chunks/cd0330316fed69ec.js","/Socco/_next/static/chunks/f4e7d0d2395103d7.js"],"AboutSection"]
+5:I[25928,["/Socco/_next/static/chunks/22501394fc3e6a8e.js","/Socco/_next/static/chunks/cb0245c14493f0df.js","/Socco/_next/static/chunks/943258493f25a0da.js","/Socco/_next/static/chunks/cd0330316fed69ec.js","/Socco/_next/static/chunks/f4e7d0d2395103d7.js"],"ExperiencesSection"]
+6:I[43903,["/Socco/_next/static/chunks/22501394fc3e6a8e.js","/Socco/_next/static/chunks/cb0245c14493f0df.js","/Socco/_next/static/chunks/943258493f25a0da.js","/Socco/_next/static/chunks/cd0330316fed69ec.js","/Socco/_next/static/chunks/f4e7d0d2395103d7.js"],"CTASection"]
+7:I[51043,["/Socco/_next/static/chunks/93fdc9414145d267.js","/Socco/_next/static/chunks/8ee2cdfd2a6ed25c.js"],"OutletBoundary"]
+8:"$Sreact.suspense"
+0:{"buildId":"X5gGNyb0vny2cR8AjUxkX","rsc":["$","$1","c",{"children":[[["$","$L2",null,{}],["$","$L3",null,{}],["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{}]],[["$","script","script-0",{"src":"/Socco/_next/static/chunks/cd0330316fed69ec.js","async":true}],["$","script","script-1",{"src":"/Socco/_next/static/chunks/f4e7d0d2395103d7.js","async":true}]],["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]]}],"loading":null,"isPartial":false}
+9:null
